@@ -23,7 +23,7 @@ This project demonstrates LED blinking using an ESP32 Development Board programm
 
 ## Working
 
-The ESP32 configures GPIO 2 as an output pin using the ESP-IDF GPIO driver. Inside the `app_main()` function, the LED is turned ON for one second and OFF for one second continuously. The LED status is also displayed on the serial monitor.
+The ESP32 configures GPIO 2 as an output pin using the ESP-IDF GPIO driver. Inside the `app_main()` function, the LED is turned ON for one second and OFF for one second continuously. The LED status is also displayed on the serial monitor..
 
 ## Output
 
@@ -34,7 +34,7 @@ The ESP32 configures GPIO 2 as an output pin using the ESP-IDF GPIO driver. Insi
 
 ## Software Used
 
-* Wokwi Simulator
+* Wokwi Simulator.
 * ESP-IDF Framework
 
 ## Files
